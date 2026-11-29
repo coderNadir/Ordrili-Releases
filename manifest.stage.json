@@ -12,16 +12,16 @@
     }
   },
   "spot": {
-    "versionName": "1.6.14",
-    "versionCode": 1006014,
+    "versionName": "1.6.15",
+    "versionCode": 1006015,
     "minSupportedVersionCode": null,
-    "releasedAt": "2026-11-25T19:27:15.200Z",
-    "releaseNotes": "Ordrili 1.6.14\n- Auto-print has a real on/off switch: off means nothing prints, on brings your last pick back.\n- Notifications stack in the corner: repeats merge (×N), hover or \"Show all\" opens them as a list.\n- Status notifications say which order and what changed (\"Order #7 · Table 12 — Now Served\").\n- Built-in categories are managed by Ordrili; Water and Energy drinks added.\n- Import drinks: when the drink's category isn't on the menu yet, a hint adds it first.",
-    "tag": "v1.6.14-stage",
+    "releasedAt": "2026-11-29T17:47:38.293Z",
+    "releaseNotes": "Ordrili 1.6.15\n- One printer? Kitchen tickets can now print on the receipt printer: turn it on in Settings → Kitchen, or tap \"Use the receipt printer\" when a kitchen ticket asks for a printer.",
+    "tag": "v1.6.15-stage",
     "files": {
-      "android": "Ordrili-Spot-android-stage-1.6.14.apk",
-      "mac": "Ordrili-Spot-mac-stage-1.6.14.dmg",
-      "windows": "Ordrili-Spot-windows-stage-1.6.14-setup.exe"
+      "android": null,
+      "mac": "Ordrili-Spot-mac-stage-1.6.15.dmg",
+      "windows": null
     }
   }
 }
