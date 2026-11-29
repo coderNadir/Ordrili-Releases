@@ -8,7 +8,7 @@
     "tag": "v1.6.15-stage",
     "files": {
       "mac": "Ordrili-Hub-mac-stage-1.6.15.dmg",
-      "windows": null
+      "windows": "Ordrili-Hub-windows-stage-1.6.15-setup.exe"
     }
   },
   "spot": {
