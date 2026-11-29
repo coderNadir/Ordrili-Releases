@@ -18,7 +18,7 @@
     "releasedAt": "2026-11-29T17:56:02.938Z",
     "releaseNotes": "Ordrili 1.6.15\n- One printer? Kitchen tickets can now print on the receipt printer: turn it on in Settings → Kitchen, or tap \"Use the receipt printer\" when a kitchen ticket asks for a printer.",
     "files": {
-      "android": null,
+      "android": "Ordrili-Spot-android-1.6.15.apk",
       "mac": "Ordrili-Spot-mac-1.6.15.dmg",
       "windows": null
     },
