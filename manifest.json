@@ -7,7 +7,7 @@
     "releaseNotes": "Ordrili 1.6.15\n- One printer? Kitchen tickets can now print on the receipt printer: turn it on in Settings → Kitchen, or tap \"Use the receipt printer\" when a kitchen ticket asks for a printer.",
     "files": {
       "mac": "Ordrili-Hub-mac-1.6.15.dmg",
-      "windows": null
+      "windows": "Ordrili-Hub-windows-1.6.15-setup.exe"
     },
     "tag": "v1.6.15"
   },
