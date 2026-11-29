@@ -1,11 +1,15 @@
 {
   "version": "1.6.15",
   "notes": "Ordrili 1.6.15\n- One printer? Kitchen tickets can now print on the receipt printer: turn it on in Settings → Kitchen, or tap \"Use the receipt printer\" when a kitchen ticket asks for a printer.",
-  "pub_date": "2026-11-29T17:47:37.837Z",
+  "pub_date": "2026-11-29T18:38:40.051Z",
   "platforms": {
     "darwin-aarch64": {
       "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTU0FqWU9BdjFlQzF1Tjl4bkZtaVR1K3pzUjYvL2l1dXFROEN0cEk5QnQxcVpWcUQrbWRuSXRLU28rVVJGd1h3TVlOSnBXWmxYU2pZcjlBR1AwSjFsN1RKeFhkcERvVEFzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTc0NDQ1CWZpbGU6T3JkcmlsaSBTcG90IFN0YWdlLmFwcC50YXIuZ3oKenhJeXRadkNWbDhVNm0zTUtyYW9nb2d2Zm04R243YUxxSTk0VzZlQkpXa3drMm0vVWZJY3UyNXhWdUVrYnR1MytubmNJQWJHcjZWSU1FK3dtUjJHRHc9PQo=",
       "url": "https://github.com/coderNadir/Ordrili-Releases/releases/download/v1.6.15-stage/Ordrili-Spot-mac-stage-1.6.15.app.tar.gz"
+    },
+    "windows-x86_64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTU0FqWU9BdjFlQ3cwQi9ZRHlXMHU5cFo3YlFBMDZLaDBRRkNmczk3Yjhxc0FrREVCanh1ZDBaRU8zRDR4RTFlNFpNakZlMm81SGVsU0l3cnFxM2tGM3FqeTNYU1NjN2d3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTc3NDcwCWZpbGU6T3JkcmlsaSBTcG90IFN0YWdlXzEuNi4xNV94NjQtc2V0dXAuZXhlClgxeTh3YWJyRG1SWXovVHBaN1RPWldSTlZrQlFRby93YlRLWS84Y1JKYi9Wb0t6ZDdyZldvbVY0RVRRUlExOCsyblR2aStvajNVOUIxK0tPeWZ2MUFBPT0K",
+      "url": "https://github.com/coderNadir/Ordrili-Releases/releases/download/v1.6.15-stage/Ordrili-Spot-windows-stage-1.6.15-setup.exe"
     }
   }
 }
