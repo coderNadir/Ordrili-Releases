@@ -7,7 +7,7 @@
     "releaseNotes": "- The in-app guide is rewritten: your free trial, subscription and add-ons explained step by step, one chapter at a time.",
     "files": {
       "mac": "Ordrili-Hub-mac-1.6.16.dmg",
-      "windows": null
+      "windows": "Ordrili-Hub-windows-1.6.16-setup.exe"
     },
     "tag": "v1.6.16"
   },
