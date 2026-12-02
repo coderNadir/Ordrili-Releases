@@ -12,16 +12,16 @@
     "tag": "v1.6.16"
   },
   "spot": {
-    "versionName": "1.6.15",
-    "versionCode": 1006015,
+    "versionName": "1.6.16",
+    "versionCode": 1006016,
     "minSupportedVersionCode": null,
-    "releasedAt": "2026-11-29T17:56:02.938Z",
-    "releaseNotes": "Ordrili 1.6.15\n- One printer? Kitchen tickets can now print on the receipt printer: turn it on in Settings → Kitchen, or tap \"Use the receipt printer\" when a kitchen ticket asks for a printer.",
+    "releasedAt": "2026-12-02T13:53:39.097Z",
+    "releaseNotes": "- The in-app guide is rewritten: your free trial, subscription and add-ons explained step by step, one chapter at a time.",
     "files": {
-      "android": "Ordrili-Spot-android-1.6.15.apk",
-      "mac": "Ordrili-Spot-mac-1.6.15.dmg",
-      "windows": "Ordrili-Spot-windows-1.6.15-setup.exe"
+      "android": null,
+      "mac": "Ordrili-Spot-mac-1.6.16.dmg",
+      "windows": null
     },
-    "tag": "v1.6.15"
+    "tag": "v1.6.16"
   }
 }
