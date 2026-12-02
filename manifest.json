@@ -18,7 +18,7 @@
     "releasedAt": "2026-12-02T13:53:39.097Z",
     "releaseNotes": "- The in-app guide is rewritten: your free trial, subscription and add-ons explained step by step, one chapter at a time.",
     "files": {
-      "android": null,
+      "android": "Ordrili-Spot-android-1.6.16.apk",
       "mac": "Ordrili-Spot-mac-1.6.16.dmg",
       "windows": null
     },
