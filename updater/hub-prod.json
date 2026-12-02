@@ -1,15 +1,11 @@
 {
-  "version": "1.6.15",
-  "notes": "Ordrili 1.6.15\n- One printer? Kitchen tickets can now print on the receipt printer: turn it on in Settings → Kitchen, or tap \"Use the receipt printer\" when a kitchen ticket asks for a printer.",
-  "pub_date": "2026-11-29T18:13:48.403Z",
+  "version": "1.6.16",
+  "notes": "- The in-app guide is rewritten: your free trial, subscription and add-ons explained step by step, one chapter at a time.",
+  "pub_date": "2026-12-02T13:52:13.289Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTU0FqWU9BdjFlQzN6Y0FyTjBZbDlmZ2lhSmRFQm8xajdBTDJLRGY3cUlrVk5iUkRMZ3ZyUENYZ3NOc2tyMHNDRjlJTzF1emNjakdTamJVdHJUVy9jN1FiMDB4Z1dpVVE0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTc0ODE4CWZpbGU6T3JkcmlsaSBIdWIuYXBwLnRhci5negowK0NjK292K2N6K3JpVFBFWGhEWDJaNWdXUUtPc3Z2NzhzZUlURDZ0ckhyUmg2aHMrRmdiaCtYeTNIaU81N0ZOT3BHb1c3YjBQelp1RTV2enZ3cnNBdz09Cg==",
-      "url": "https://github.com/coderNadir/Ordrili-Releases/releases/download/v1.6.15/Ordrili-Hub-mac-1.6.15.app.tar.gz"
-    },
-    "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTU0FqWU9BdjFlQzFKdTdmbFl3bzl2YW9ERWo5dlhYOGFuZUFzME1Fc3JOUnVFN3ZrdUhJN2UvbHNQdTcxSEU0K0hWcnFBUWlRRUFtV3JvYU5HTGljOEVWNFdHTkRPQVE4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTc1ODE2CWZpbGU6T3JkcmlsaSBIdWJfMS42LjE1X3g2NC1zZXR1cC5leGUKUk9jTmpYZ3NvRCtWVkV1MFBLejZ5YVEyczU1aVZCVVFXN1FSc0cvditQR21WTHYxZytnc3hZRFhzbjc1U2puQkFJZTNMSXY4V1NEVUZJWHkrNWhDQ0E9PQo=",
-      "url": "https://github.com/coderNadir/Ordrili-Releases/releases/download/v1.6.15/Ordrili-Hub-windows-1.6.15-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTU0FqWU9BdjFlQyt3c1Z0T0Zrc2VzRDM4OU5wN0RHajBBcHBXd0pGek91N2E2L3ZHRXN3eURVNGl6aU9FdVRpcTBlbk5TLzUvZXpKdmVBcXk1Um5FK3JGek1VS2NhRlE4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MjE5NDczCWZpbGU6T3JkcmlsaSBIdWIuYXBwLnRhci5negpGS2NEYlZFV0hlc3BDTC9GdjN0Rml2QWR6VGVsdFNhTm1zdFB4cVkwTTdVTW53aFk0WlpaNmNGMmVKVkhLUHJ1NFA5Z0x1eVBXY2ZvTXBMM25Yc1BCQT09Cg==",
+      "url": "https://github.com/coderNadir/Ordrili-Releases/releases/download/v1.6.16/Ordrili-Hub-mac-1.6.16.app.tar.gz"
     }
   }
 }
