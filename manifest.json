@@ -1,15 +1,15 @@
 {
   "hub": {
-    "versionName": "1.6.16",
-    "versionCode": 1006016,
+    "versionName": "1.6.17",
+    "versionCode": 1006017,
     "minSupportedVersionCode": null,
-    "releasedAt": "2026-12-02T13:52:13.739Z",
-    "releaseNotes": "- The in-app guide is rewritten: your free trial, subscription and add-ons explained step by step, one chapter at a time.",
+    "releasedAt": "2026-12-06T13:30:01.757Z",
+    "releaseNotes": "- Menu import: a number keypad for prices and costs.\n- Menu import: asks before you leave while your menu is being read or before your changes are imported.\n- Menu import: tells you right away when today's imports are used up, with how to reach support.\n- Hub: all built-in menu categories show again, and staff permission changes now reach the Hub.",
     "files": {
-      "mac": "Ordrili-Hub-mac-1.6.16.dmg",
-      "windows": "Ordrili-Hub-windows-1.6.16-setup.exe"
+      "mac": "Ordrili-Hub-mac-1.6.17.dmg",
+      "windows": null
     },
-    "tag": "v1.6.16"
+    "tag": "v1.6.17"
   },
   "spot": {
     "versionName": "1.6.16",
