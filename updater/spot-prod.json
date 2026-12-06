@@ -1,15 +1,11 @@
 {
-  "version": "1.6.16",
-  "notes": "- The in-app guide is rewritten: your free trial, subscription and add-ons explained step by step, one chapter at a time.",
-  "pub_date": "2026-12-02T14:27:52.984Z",
+  "version": "1.6.17",
+  "notes": "- Menu import: a number keypad for prices and costs.\n- Menu import: asks before you leave while your menu is being read or before your changes are imported.\n- Menu import: tells you right away when today's imports are used up, with how to reach support.\n- Hub: all built-in menu categories show again, and staff permission changes now reach the Hub.",
+  "pub_date": "2026-12-06T13:31:26.775Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTU0FqWU9BdjFlQ3hMUmp1QjFWOExsczZzUjVvNDI1a1FwdXZuaGpOMSs4TTdZWXlLQitRaUpQaVVZV0tTbzBaa25qZG9QazBLV3g4UW5CQTl5MVB5UFdJZHVWdTdVdndvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MjE5NjExCWZpbGU6T3JkcmlsaSBTcG90LmFwcC50YXIuZ3oKUXRQSEhMQ3k2ZWNUV2ViaUNEQisxVlh3ZnEwS0luMTFPbEFTWUduY3JIZThCOUwyM2p2ckp4cnZwTzhITGJuTWVtS2FOaFd0cHg3SHFKOFpzNityQmc9PQo=",
-      "url": "https://github.com/coderNadir/Ordrili-Releases/releases/download/v1.6.16/Ordrili-Spot-mac-1.6.16.app.tar.gz"
-    },
-    "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTU0FqWU9BdjFlQytmMWM4WUJ2Vk5CSWZSU2IxMW0zYXlJQnhSaDMzanRjNWdHcWpyQVdrYk90WE54M201SkhEZTlqdTNNTDVITEJzL250U2E0Nlg1V01JVVQ0Ukxrc0FrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MjIxMjkwCWZpbGU6T3JkcmlsaSBTcG90XzEuNi4xNl94NjQtc2V0dXAuZXhlCjMxS3c0THJIU25IZVRXTjVWb1RTeEtzT2IwdFoxaDlQM3dqYXIrTmxocTZ3cDBkU2NjcDJ3Zmk0a256WjdrSE1OQXpCcXZKcEgvS3ZxY0JJY2lKREF3PT0K",
-      "url": "https://github.com/coderNadir/Ordrili-Releases/releases/download/v1.6.16/Ordrili-Spot-windows-1.6.16-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTU0FqWU9BdjFlQzF4eWt5aGVLZjhPeTRnZG04cHpSajNpY2RON1l2MlNGVGxVSzRkR1huNlpGbFV0R044RlZDTUU0cG1QTmREYTZhVVhKRFYydm82aXUwZmt1ZER5VlFBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTYzODc2CWZpbGU6T3JkcmlsaSBTcG90LmFwcC50YXIuZ3oKTTVJQWduR3VSSWVHUTNlc0dockFpRUJnRnFIV1F1bzZVdEFreE8rUUo3SFNTd0pocWlVWHVtbjRPNHFjajhRNXNDdUhMeDV6akhxZ3BZUC9oc2JORGc9PQo=",
+      "url": "https://github.com/coderNadir/Ordrili-Releases/releases/download/v1.6.17/Ordrili-Spot-mac-1.6.17.app.tar.gz"
     }
   }
 }
