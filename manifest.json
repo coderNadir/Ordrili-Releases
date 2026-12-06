@@ -18,7 +18,7 @@
     "releasedAt": "2026-12-06T13:31:27.274Z",
     "releaseNotes": "- Menu import: a number keypad for prices and costs.\n- Menu import: asks before you leave while your menu is being read or before your changes are imported.\n- Menu import: tells you right away when today's imports are used up, with how to reach support.\n- Hub: all built-in menu categories show again, and staff permission changes now reach the Hub.",
     "files": {
-      "android": null,
+      "android": "Ordrili-Spot-android-1.6.17.apk",
       "mac": "Ordrili-Spot-mac-1.6.17.dmg",
       "windows": null
     },
