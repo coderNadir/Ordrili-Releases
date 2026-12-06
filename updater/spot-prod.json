@@ -1,11 +1,15 @@
 {
   "version": "1.6.17",
   "notes": "- Menu import: a number keypad for prices and costs.\n- Menu import: asks before you leave while your menu is being read or before your changes are imported.\n- Menu import: tells you right away when today's imports are used up, with how to reach support.\n- Hub: all built-in menu categories show again, and staff permission changes now reach the Hub.",
-  "pub_date": "2026-12-06T13:31:26.775Z",
+  "pub_date": "2026-12-06T13:59:15.701Z",
   "platforms": {
     "darwin-aarch64": {
       "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTU0FqWU9BdjFlQzF4eWt5aGVLZjhPeTRnZG04cHpSajNpY2RON1l2MlNGVGxVSzRkR1huNlpGbFV0R044RlZDTUU0cG1QTmREYTZhVVhKRFYydm82aXUwZmt1ZER5VlFBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTYzODc2CWZpbGU6T3JkcmlsaSBTcG90LmFwcC50YXIuZ3oKTTVJQWduR3VSSWVHUTNlc0dockFpRUJnRnFIV1F1bzZVdEFreE8rUUo3SFNTd0pocWlVWHVtbjRPNHFjajhRNXNDdUhMeDV6akhxZ3BZUC9oc2JORGc9PQo=",
       "url": "https://github.com/coderNadir/Ordrili-Releases/releases/download/v1.6.17/Ordrili-Spot-mac-1.6.17.app.tar.gz"
+    },
+    "windows-x86_64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTU0FqWU9BdjFlQzB0L3Y4cXBlNzJoZ3hIdjhGOXVzSG9XR0trQmJqMjlkVTlzZ1NNeXgyT2g3V3RxQ3VtVEhVQ0lEZmpkejZOZ3ZRYldTMmlONkE5RkxRUHpOV1k1aEFzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTY1NDc4CWZpbGU6T3JkcmlsaSBTcG90XzEuNi4xN194NjQtc2V0dXAuZXhlCkIyTmE4ajcxdFFMQVRQZEFna0VGNklLSGJEVnFpUU4vY3UvNlRDSmF5Z2dmSHRybUJHMzQ1YlJKMERZVm1OVVBtU2Fvb2x1bWdtNExXZjlIWllyL0JRPT0K",
+      "url": "https://github.com/coderNadir/Ordrili-Releases/releases/download/v1.6.17/Ordrili-Spot-windows-1.6.17-setup.exe"
     }
   }
 }
