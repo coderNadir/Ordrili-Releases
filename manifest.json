@@ -20,7 +20,7 @@
     "files": {
       "android": "Ordrili-Spot-android-1.6.17.apk",
       "mac": "Ordrili-Spot-mac-1.6.17.dmg",
-      "windows": null
+      "windows": "Ordrili-Spot-windows-1.6.17-setup.exe"
     },
     "tag": "v1.6.17"
   }
